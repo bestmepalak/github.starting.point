@@ -1,0 +1,15 @@
+web-and-python-learning/
+│
+├── html/
+│   ├── index.html
+│
+├── css/
+│   ├── style.css
+│
+├── javascript/
+│   ├── script.js
+│
+├── python/
+│   ├── basics.py
+│
+└── README.md
