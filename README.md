@@ -1,8 +1,8 @@
-# 🚀 PlacelQ – Placement Management Portal
+# 🚀  Placement Management Portal
 
 ## 📌 Project Overview
 
-**PlacelQ** is a web-based Placement Management Portal designed to simplify the placement process for students, recruiters, and placement teams.
+This  is a web-based Placement Management Portal designed to simplify the placement process for students, recruiters, and placement teams.
 
 In many colleges, placement activities are managed using spreadsheets, emails, and multiple platforms, which makes it difficult to maintain records, track opportunities, and ensure smooth communication. PlacelQ provides a centralized solution to manage placement-related activities efficiently.
 
@@ -10,7 +10,7 @@ In many colleges, placement activities are managed using spreadsheets, emails, a
 
 ## 🎯 Objective
 
-The main objective of PlacelQ is to create a single platform where students can:
+The main objective of the project is to create a single platform where students can:
 
 * Track placement opportunities
 * Manage their profiles
@@ -36,7 +36,7 @@ Traditional placement management systems face challenges such as:
 
 ## 💡 Solution
 
-PlacelQ provides an organized digital platform with features like:
+Our project provides an organized digital platform with features like:
 
 ### 👨‍🎓 Student Dashboard
 
